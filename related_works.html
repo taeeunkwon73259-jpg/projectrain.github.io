@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Related Works - Project R.A.I.N.</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+        serif: ['Playfair Display', 'serif'],
+      }
+    }
+  }
+}
+</script>
+<style>
+  body { transition: background-color 0.3s ease, color 0.3s ease; }
+</style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased dark:bg-[#0E0F37] dark:text-gray-100 flex flex-col min-h-screen">
+
+<!-- 상단 메뉴바 (전체 탭 드롭다운 적용 & Resilience 강조) -->
+<nav class="bg-white/90 dark:bg-[#0E0F37]/90 backdrop-blur-md shadow-sm fixed w-full z-50 top-0">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center">
+      
+      <!-- 로고 (클릭 시 메인 화면으로 이동) -->
+      <div class="flex-shrink-0 flex items-center">
+        <a href="index.html" class="font-serif font-bold text-2xl text-blue-600 dark:text-blue-400">Project R.A.I.N.</a>
+      </div>
+
+      <div class="hidden md:flex space-x-8 items-center font-medium h-full">
+        <!-- Home -->
+        <a href="index.html" class="text-gray-600 dark:text-gray-300 hover:text-blue-600">Home</a>
+
+        <!-- Resilience 탭 -->
+        <div class="relative group h-full flex items-center cursor-pointer">
+          <span class="text-gray-600 dark:text-gray-300 hover:text-blue-600 flex items-center gap-1 transition-colors">
+            Resilience
+            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </span>
+          <div class="absolute top-16 left-0 w-48 bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-b-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 overflow-hidden">
+            <a href="mission.html" class="block px-5 py-3 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700 hover:text-blue-600">Mission</a>
+          </div>
+        </div>
+
+        <!-- Art 탭 -->
+        <div class="relative group h-full flex items-center cursor-pointer">
+          <span class="text-gray-600 dark:text-gray-300 hover:text-blue-600 flex items-center gap-1 transition-colors">
+            Art
+            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </span>
+          <div class="absolute top-16 left-0 w-48 bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-b-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 overflow-hidden">
+            <a href="rain_gallery.html" class="block px-5 py-3 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700 hover:text-blue-600">Rain gallery</a>
+          </div>
+        </div>
+
+        <!-- Impact 탭 -->
+        <div class="relative group h-full flex items-center cursor-pointer">
+          <span class="text-gray-600 dark:text-gray-300 hover:text-blue-600 flex items-center gap-1 transition-colors">
+            Impact
+            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </span>
+          <div class="absolute top-16 left-0 w-48 bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-b-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 overflow-hidden">
+            <a href="team.html" class="block px-5 py-3 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700 hover:text-blue-600 border-b border-gray-100 dark:border-gray-700">The Team</a>
+            <a href="navigate.html#impact" class="block px-5 py-3 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700 hover:text-blue-600">Impact</a>
+          </div>
+        </div>
+
+        <!-- Related Works 탭 (현재 페이지이므로 파란색으로 활성화) -->
+        <a href="related_works.html" class="text-blue-600 dark:text-blue-400 font-bold">Related Works</a>
+
+        <!-- Navigate 탭 -->
+        <div class="relative group h-full flex items-center cursor-pointer">
+          <span class="text-gray-600 dark:text-gray-300 hover:text-blue-600 flex items-center gap-1 transition-colors">
+            Navigate
+            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </span>
+          <div class="absolute top-16 right-0 w-48 bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-b-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 overflow-hidden">
+            <a href="navigate.html#contact" class="block px-5 py-3 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700 hover:text-blue-600">Contact</a>
+          </div>
+        </div>
+
+</div>
+      
+      <!-- 오른쪽 버튼 그룹 (다크모드 & 햄버거 메뉴) -->
+      <div class="flex items-center gap-3">
+        <!-- 데스크탑 Join 버튼 -->
+        <a href="navigate.html#contact" class="hidden md:block bg-blue-600 text-white px-5 py-2 rounded-full font-medium hover:bg-blue-700 transition shadow-md">Join Campaign</a>
+        
+        <!-- 다크모드 버튼 -->
+        <button id="theme-toggle" class="p-2 rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+          <svg id="theme-toggle-dark-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+          <svg id="theme-toggle-light-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+        </button>
+
+        <!-- 모바일 햄버거 버튼 -->
+        <button id="mobile-menu-btn" class="md:hidden text-gray-600 dark:text-gray-300 hover:text-blue-600 focus:outline-none p-1">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- [모바일 전용] 펼쳐지는 세부 메뉴창 -->
+  <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-[#0E0F37] border-t border-gray-100 dark:border-gray-800 shadow-xl pb-4">
+    <div class="px-4 pt-2 pb-3 space-y-1">
+      <a href="index.html" class="block px-3 py-3 text-base font-medium text-gray-800 dark:text-gray-200 hover:text-blue-600 border-b border-gray-100 dark:border-gray-800">Home</a>
+      <a href="mission.html" class="block px-3 py-3 text-base font-medium text-gray-800 dark:text-gray-200 hover:text-blue-600 border-b border-gray-100 dark:border-gray-800">Resilience (Mission)</a>
+      <a href="rain_gallery.html" class="block px-3 py-3 text-base font-medium text-gray-800 dark:text-gray-200 hover:text-blue-600 border-b border-gray-100 dark:border-gray-800">Art (Rain Gallery)</a>
+      <a href="team.html" class="block px-3 py-3 text-base font-medium text-gray-800 dark:text-gray-200 hover:text-blue-600 border-b border-gray-100 dark:border-gray-800">Impact (The Team)</a>
+      <a href="navigate.html#impact" class="block px-3 py-3 pl-8 text-sm text-gray-600 dark:text-gray-400 hover:text-blue-600 border-b border-gray-100 dark:border-gray-800">- Impact Stats</a>
+      <a href="related_works.html" class="block px-3 py-3 text-base font-medium text-blue-600 dark:text-blue-400 font-bold border-b border-gray-100 dark:border-gray-800">Related Works</a>
+      <a href="navigate.html#contact" class="block px-3 py-3 text-base font-medium text-gray-800 dark:text-gray-200 hover:text-blue-600">Navigate (Contact)</a>
+      <div class="mt-4 px-3">
+        <a href="navigate.html#contact" class="w-full block text-center bg-blue-600 text-white px-5 py-3 rounded-full font-medium hover:bg-blue-700 transition shadow-md">Join Campaign</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- 상단 메뉴바에 내용이 가려지지 않도록 패딩(pt-32) 추가 -->
+<main class="pt-32 pb-10 flex-grow">
+  <!-- Related Works intro -->
+  <section class="py-10 bg-white dark:bg-[#0E0F37]/50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="font-serif text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">Related Works</h2>
+      <div class="w-24 h-1 bg-blue-600 mx-auto rounded-full mb-8"></div>
+      <p class="text-gray-600 dark:text-gray-300 text-lg leading-relaxed">
+        Project R.A.I.N. makes the hidden human cost of climate disasters visible through art.
+        The founder's related work approaches the same question from the side of technology:
+        how can we make the invisible costs of everyday choices visible, and help people act on them?
+      </p>
+    </div>
+  </section>
+
+  <!-- Wearth -->
+  <section id="wearth" class="py-10 scroll-mt-24">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-gray-50 dark:bg-gray-800/60 p-8 md:p-10 rounded-2xl border border-gray-100 dark:border-gray-700/50 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 bg-green-100 text-green-700 rounded-full flex items-center justify-center text-2xl">👕</div>
+            <div>
+              <h3 class="font-serif text-2xl md:text-3xl font-bold text-gray-900 dark:text-white">Wearth</h3>
+              <p class="text-sm text-gray-500 dark:text-gray-400">Wear + Earth · Android app · Built independently by Stella Kwon</p>
+            </div>
+          </div>
+          <span class="inline-block self-start md:self-center bg-blue-100 text-blue-700 dark:bg-blue-900/50 dark:text-blue-300 text-xs font-semibold px-3 py-1 rounded-full">Google Play beta: coming soon</span>
+        </div>
+
+        <p class="text-gray-700 dark:text-gray-300 mb-8 leading-relaxed">
+          Wearth is a sustainable secondhand fashion app. It scores each clothing item with SAFR
+          (Sustainability Assessment Framework for Retail), a scoring system based on material, length of use,
+          condition, and washing habits, and shows exactly how every score is calculated. Brand is intentionally
+          not scored, so lesser-known sustainable brands compete equally with famous ones.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+          <div class="bg-white dark:bg-gray-900/40 p-6 rounded-xl border border-gray-100 dark:border-gray-700/50">
+            <div class="text-2xl mb-3">📊</div>
+            <h4 class="font-bold text-gray-900 dark:text-white mb-2">SAFR Score</h4>
+            <p class="text-sm text-gray-600 dark:text-gray-300">A transparent 0–100 sustainability score, with on-device keyword analysis of item descriptions.</p>
+          </div>
+          <div class="bg-white dark:bg-gray-900/40 p-6 rounded-xl border border-gray-100 dark:border-gray-700/50">
+            <div class="text-2xl mb-3">🏔️</div>
+            <h4 class="font-bold text-gray-900 dark:text-white mb-2">Skyline Query</h4>
+            <p class="text-sm text-gray-600 dark:text-gray-300">Instead of a single ranking, highlights the items that are the best trade-offs between sustainability, price, and condition.</p>
+          </div>
+          <div class="bg-white dark:bg-gray-900/40 p-6 rounded-xl border border-gray-100 dark:border-gray-700/50">
+            <div class="text-2xl mb-3">🔒</div>
+            <h4 class="font-bold text-gray-900 dark:text-white mb-2">Private by Design</h4>
+            <p class="text-sm text-gray-600 dark:text-gray-300">No account, no ads, no tracking. Everything stays on the user's phone.</p>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-200 dark:border-gray-700 pt-6 mb-6">
+          <h4 class="font-bold text-gray-900 dark:text-white mb-3">Recognition</h4>
+          <ul class="space-y-2 text-sm text-gray-700 dark:text-gray-300 mb-5">
+            <li>🏅 Semifinalist, Technovation Girls 2026 (Senior Division), a global competition with participants from more than 100 countries</li>
+          </ul>
+          <h4 class="font-bold text-gray-900 dark:text-white mb-3">In the News</h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <a href="https://newsadvance.com/news/local/business/development/article_8b94b9dd-e4ec-4405-bcf7-11b14d919e3b.html" target="_blank" rel="noopener"
+               class="block bg-white dark:bg-gray-900/40 p-5 rounded-xl border border-gray-100 dark:border-gray-700/50 hover:border-blue-400 hover:-translate-y-1 transform transition duration-300">
+              <p class="text-xs text-blue-600 dark:text-blue-400 font-semibold uppercase tracking-wider mb-1">📰 The News &amp; Advance · Article</p>
+              <p class="font-medium text-gray-900 dark:text-white mb-1">Virginia Episcopal School student's app earns recognition in global contest</p>
+              <p class="text-xs text-gray-500 dark:text-gray-400">July 2026 · Read article →</p>
+            </a>
+            <a href="https://www.wdbj7.com/video/2026/07/08/wdbj7-top-local-headlines-lynchburg-teen-creates-clothing-app/" target="_blank" rel="noopener"
+               class="block bg-white dark:bg-gray-900/40 p-5 rounded-xl border border-gray-100 dark:border-gray-700/50 hover:border-blue-400 hover:-translate-y-1 transform transition duration-300">
+              <p class="text-xs text-blue-600 dark:text-blue-400 font-semibold uppercase tracking-wider mb-1">📺 WDBJ7 · TV News</p>
+              <p class="font-medium text-gray-900 dark:text-white mb-1">Lynchburg Teen Creates Clothing App</p>
+              <p class="text-xs text-gray-500 dark:text-gray-400">July 8, 2026 · Watch video →</p>
+            </a>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-200 dark:border-gray-700 pt-6 mb-6">
+          <h4 class="font-bold text-gray-900 dark:text-white mb-3">How it connects to R.A.I.N.</h4>
+          <p class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
+            Both projects start from the same idea: the costs of climate change are real but often invisible.
+            R.A.I.N. uses art and empathy to make the human side of urban flooding visible; Wearth uses data and
+            algorithms to make the environmental cost of clothing visible. Floods also leave families without
+            clothing and basic supplies, so a planned future version of Wearth will explore routing clothing
+            donations to disaster-relief collection points.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-3">
+          <a href="wearth-privacy.html" class="text-sm bg-white dark:bg-gray-900/40 text-gray-700 dark:text-gray-300 px-5 py-2 rounded-full border border-gray-200 dark:border-gray-700 hover:text-blue-600 transition">Wearth Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-gray-950 text-gray-400 py-12 text-center text-sm mt-auto">
+  <p class="mb-2">© 2026 Project R.A.I.N. Founded by Stella Kwon.</p>
+  <p>Merging Environmental Engineering, Digital Art, and Community Empathy.</p>
+</footer>
+
+<script>
+// 다크모드 제어 스크립트
+const themeToggleBtn = document.getElementById('theme-toggle');
+const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+
+function updateThemeUI(isDark) {
+  if (isDark) {
+    document.documentElement.classList.add('dark');
+    themeToggleLightIcon.classList.remove('hidden');
+    themeToggleDarkIcon.classList.add('hidden');
+  } else {
+    document.documentElement.classList.remove('dark');
+    themeToggleDarkIcon.classList.remove('hidden');
+    themeToggleLightIcon.classList.add('hidden');
+  }
+}
+
+const isDarkMode = localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches);
+updateThemeUI(isDarkMode);
+
+themeToggleBtn.addEventListener('click', function() {
+  const currentDark = document.documentElement.classList.contains('dark');
+  if (currentDark) {
+    localStorage.setItem('color-theme', 'light');
+    updateThemeUI(false);
+  } else {
+    localStorage.setItem('color-theme', 'dark');
+    updateThemeUI(true);
+  }
+});
+  // 모바일 메뉴 제어 스크립트
+const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+if (mobileMenuBtn && mobileMenu) {
+  mobileMenuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+}
+</script>
+</body>
+</html>
